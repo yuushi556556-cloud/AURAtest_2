@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA | Pure Sound Experience</title>
+  <style>
+    /* 全体の基本設定 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+
+    html {
+  scroll-behavior: smooth;
+}
+
+
+
+    body {
+      background-color: #1c1c22; /* 深い黒 */
+      color: #f4f4f6;            /* 視認性の高いオフホワイト */
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Yu Gothic", sans-serif;
+      line-height: 1.7;
+      letter-spacing: 0.05em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ヘッダー */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 5%;
+      border-bottom: 1px solid #1f1f24;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+    }
+
+    nav a {
+      margin-left: 24px;
+      font-size: 0.85rem;
+      color: #a0a0ab;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    /* メインビジュアル（ヒーローエリア） */
+    .hero {
+      position: relative;
+      height: 85vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      /* 背景画像（黒のオーバーレイを重ねて文字を読みやすくしています） */
+      background: linear-gradient(rgba(46, 46, 215, 0.55), rgba(10, 10, 12, 0.85)),
+                  url('https://images.pexels.com/photos/374046/pexels-photo-374046.jpeg') center/cover no-repeat;
+      padding: 0 20px;
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: 300;
+      letter-spacing: 0.15em;
+      margin-bottom: 16px;
+    }
+
+    .hero-content p {
+      color: #b0b0ba;
+      font-size: 1rem;
+      margin-bottom: 32px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 36px;
+      border: 1px solid #ffffff;
+      font-size: 0.85rem;
+      letter-spacing: 0.15em;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #ffffff;
+      color: #0a0a0c;
+    }
+
+    /* 共通セクション設定 */
+    section {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 100px 20px;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      font-weight: 400;
+      letter-spacing: 0.2em;
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    /* コンセプト */
+    .concept {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto;
+      color: #c4c4cc;
+    }
+
+    /* 製品一覧（横並びカード） */
+    .product-grid {
+      display: flex;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .product-card {
+      flex: 1 1 280px;
+      background-color: #131317;
+      border: 1px solid #222228;
+    }
+
+    .product-card img {
+      height: 240px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 24px;
+    }
+
+    .product-info h3 {
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .product-info p {
+      font-size: 0.85rem;
+      color: #9a9aa6;
+      margin-bottom: 16px;
+    }
+
+    .price {
+      font-size: 0.95rem;
+      color: #e0e0e6;
+    }
+
+    /* フッター */
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      border-top: 1px solid #1f1f24;
+      color: #6e6e78;
+      font-size: 0.8rem;
+    }
+
+    /* スマホ用の簡単な調整 */
+    @media (max-width: 600px) {
+      .hero-content h1 {
+        font-size: 2rem;
+      }
+      nav {
+        display: none; /* スマホではナビを非表示にしてシンプルに */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header>
+    <div class="logo">AURA</div>
+    <nav>
+      <a href="#concept">CONCEPT</a>
+      <a href="#products">PRODUCTS</a>
+      <a href="#contact">SUPPORT</a>
+    </nav>
+  </header>
+
+  <!-- メインビジュアル -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>SILENCE &amp; PURE SOUND</h1>
+      <p>原音の空気感まで描き出す、次世代のリスニング体験。</p>
+      <a href="#products" class="btn">VIEW PRODUCTS</a>
+    </div>
+  </div>
+
+  <!-- コンセプト -->
+  <section id="concept">
+    <h2 class="section-title">CONCEPT</h2>
+    <p class="concept">
+      AURAは、余計な装飾を削ぎ落としたミニマルなデザインと、<br>
+      スタジオの空気感すら再現する音響技術を融合させたオーディオブランドです。<br>
+      静寂の中から立ち上がる一音一音の輪郭を、あなたの日常へ届けます。
+    </p>
+  </section>
+
+  <!-- 製品紹介 -->
+  <section id="products">
+    <h2 class="section-title">PRODUCTS</h2>
+    <div class="product-grid">
+
+      <!-- 製品1 -->
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=800&q=80" alt="AURA ONE ヘッドホン">
+        <div class="product-info">
+          <h3>AURA ONE</h3>
+          <p>密閉型リファレンスヘッドホン。深い低域と澄み切った高域を両立。</p>
+          <div class="price">¥48,000</div>
+        </div>
+      </div>
+
+      <!-- 製品2 -->
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=800&q=80" alt="AURA PODS ワイヤレスイヤホン">
+        <div class="product-info">
+          <h3>AURA PODS</h3>
+          <p>アクティブノイズキャンセリング搭載の完全ワイヤレスイヤホン。</p>
+          <div class="price">¥26,800</div>
+        </div>
+      </div>
+
+      <!-- 製品3 -->
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=800&q=80" alt="AURA CORE スピーカー">
+        <div class="product-info">
+          <h3>AURA CORE</h3>
+          <p>空間全体に均一な音を広げるアルミ削り出しワイヤレススピーカー。</p>
+          <div class="price">¥64,000</div>
+        </div>
+      </div>
+
+
+
+      <!-- 製品４ -->
+      <div class="product-card">
+        <img src="https://images.pexels.com/photos/11398246/pexels-photo-11398246.jpeg" alt="AURA ONE ヘッドホン">
+        <div class="product-info">
+          <h3>AURA TWO</h3>
+          <p>密閉型リファレンスヘッドホン。深い低域と澄み切った高域を両立。</p>
+          <div class="price">¥58,000</div>
+        </div>
+      </div>
+
+      <!-- 製品５ -->
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1627989580309-bfaf3e58af6f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="AURA PODS ワイヤレスイヤホン">
+        <div class="product-info">
+          <h3>AURA PODS2</h3>
+          <p>アクティブノイズキャンセリング搭載の完全ワイヤレスイヤホン。</p>
+          <div class="price">¥36,800</div>
+        </div>
+      </div>
+
+      <!-- 製品６ -->
+      <div class="product-card">
+        <img src="https://images.pexels.com/photos/9859589/pexels-photo-9859589.jpeg" alt="AURA CORE スピーカー">
+        <div class="product-info">
+          <h3>AURA CORE2</h3>
+          <p>専用ウーファー搭載スピーカー。</p>
+          <div class="price">¥74,000</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer id="contact">
+    <p>&copy; 2026 AURA AUDIO. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
